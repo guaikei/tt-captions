@@ -6,7 +6,7 @@ name: tt-captions
 description: "TikTok文案标题数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
-display_name: "TikTok文案标题数据｜关键词搜索·作品文案·内容详情·互动数据"
+display_name: "TikTok文案标题数据｜搜索·作品文案·内容详情·互动数据"
 display_name_en: "TikTok Captions"
 description_zh: "TikTok文案标题公开数据（只读）：作品 desc 描述文本、create_time 发布时间与互动数等结构化字段，关键词搜视频（相关度/最多点赞排序与时间窗筛选），博主作品列表与互动数据，单条视频评论；按关键词做爆款选题与竞品对标（search→comment）。输出结构化 JSON，可直接导入 Excel/BI，用于选题、对标账号、竞品分析、评论舆情监控与文案标题数据整理。无需登录 TikTok、不写操作、零第三方依赖；无视频详情命令，视频链接仅用于拉评论。按量 Token 单次最多 10000 条；包月 Token 搜索/作品 ≤30、评论 ≤40 条，超限返回 PLAN_LIMIT。"
 description_en: "TikTok public caption and title data, read-only: post desc text, create_time and engagement counters in structured JSON; keyword video search with relevance/top-likes sorting and time-window filters; a creator's post list with engagement metrics; video comments for viral topic selection, competitor benchmarking and sentiment monitoring. Structured JSON drops straight into Excel/BI for topic planning, account benchmarking and caption/title data curation. No TikTok login, no write operations, zero third-party dependencies; there is no video-detail command, video links are used for comments only. Up to 10,000 records per metered call; on monthly plans search and posts are capped at 30 and comments at 40, beyond which PLAN_LIMIT is returned."
